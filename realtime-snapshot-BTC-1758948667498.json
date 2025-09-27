@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-09-27T04:51:07.498Z",
+  "selectedCoin": "BTC",
+  "currentPrice": 109638.8,
+  "ohlc": {
+    "open": 109640.35,
+    "high": 109644.09000000001,
+    "low": 109638.8,
+    "close": 109638.8
+  },
+  "candleClose": 51,
+  "session": 202509270451,
+  "chartDataLength": 81,
+  "lastCandle": [
+    1758948659344,
+    109641.39,
+    109642.29,
+    109639.84,
+    109642.09
+  ],
+  "userBalance": 50215555,
+  "selectedAmount": "100000",
+  "selectedValue": ""
+}

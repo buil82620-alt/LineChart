@@ -1,0 +1,47 @@
+{
+  "timestamp": "2025-09-27T04:51:19.549Z",
+  "lastMessage": {
+    "type": "whoami",
+    "data": {
+      "id": "68c5743d1106beca2ea58b38",
+      "fullname": "demo08",
+      "username": "demo08",
+      "ip": "1.52.34.58",
+      "note": "",
+      "phone": "0373818743",
+      "isActive": true,
+      "isVerified": true,
+      "role": "USER",
+      "telegramChatId": 0,
+      "ref": "qqqqq",
+      "balance": 50215555,
+      "bank_name": "Vietcombank",
+      "bank_number": "11111112534",
+      "bank_holder": "ythgf nfgdf",
+      "id_number": "051201015353",
+      "id_front": "https://res.cloudinary.com/dxin9saex/image/upload/v1757836201/flfolt7yhf7ogml8pb8r.jpg",
+      "id_back": "https://res.cloudinary.com/dxin9saex/image/upload/v1757836203/dmgylzfw726cdntefqzd.jpg",
+      "ip_address": "",
+      "amountSpent": 45100000,
+      "amountDeposit": 64555555,
+      "amountWithdraw": 0,
+      "amountWon": 14760000,
+      "amountLost": 28700000,
+      "_destroy": false,
+      "createdAt": "2025-09-13T13:40:14.002Z",
+      "updatedAt": "2025-09-27T04:44:27.022Z"
+    }
+  },
+  "ohlcRealTime": {
+    "date": 1758948659344,
+    "open": 109640.35,
+    "high": 109645.02,
+    "low": 109638.8,
+    "close": 109638.8,
+    "volume": 0.01,
+    "candleClose": 39,
+    "type": "order"
+  },
+  "session": 202509270451,
+  "selectedCoin": "BTC"
+}

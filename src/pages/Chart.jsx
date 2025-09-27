@@ -54,7 +54,7 @@ const Chart = () => {
   };
   useEffect(() => {
     //axios.get(`https://api.binance.com/api/v3/klines?symbol=${activeTab === 2 ? "ETH" : activeTab === 3 ? "XRP" : "DOT"}USDT&interval=1m&limit=70`)
-    axios.get(`https://api.binance.com/api/v3/klines?symbol=${selectedCoin}USDT&interval=1m&limit=60`)
+    axios.get(`https://api.binance.com/api/v3/klines?symbol=${selectedCoin}USDT&interval=1s&limit=360`)
       .then((res) => {
         const response = res.data;
         const formattedData = response.map((d) => {
@@ -346,9 +346,6 @@ const Chart = () => {
   useEffect(() => {
     refreshUser();
   }, []);
-
-
-
 
   return (
     <div className='container-bg max-w-7xl mx-auto'>
